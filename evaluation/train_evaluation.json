@@ -1,0 +1,66 @@
+{
+  "mean_recall_at_10": 0.4344,
+  "per_query_results": [
+    {
+      "query": "I am hiring for Java developers who can also collaborate effectively with my bus...",
+      "relevant": 5,
+      "retrieved_relevant": 3,
+      "recall": 0.6
+    },
+    {
+      "query": "I want to hire new graduates for a sales role in my company, the budget is for a...",
+      "relevant": 9,
+      "retrieved_relevant": 5,
+      "recall": 0.5556
+    },
+    {
+      "query": "I am looking for a COO for my company in China and I want to see if they are cul...",
+      "relevant": 6,
+      "retrieved_relevant": 0,
+      "recall": 0.0
+    },
+    {
+      "query": "KEY RESPONSIBITILES:\n\nManage the sound-scape of the station through appropriate ...",
+      "relevant": 5,
+      "retrieved_relevant": 1,
+      "recall": 0.2
+    },
+    {
+      "query": "Content Writer required, expert in English and SEO....",
+      "relevant": 5,
+      "retrieved_relevant": 4,
+      "recall": 0.8
+    },
+    {
+      "query": "Find me 1 hour long assesment for the below job at SHL\nJob Description\n\n Join a ...",
+      "relevant": 9,
+      "retrieved_relevant": 5,
+      "recall": 0.5556
+    },
+    {
+      "query": "ICICI Bank Assistant Admin, Experience required 0-2 years, test should be 30-40 ...",
+      "relevant": 6,
+      "retrieved_relevant": 2,
+      "recall": 0.3333
+    },
+    {
+      "query": "We're looking for a Marketing Manager who can drive Recro\u2019s brand positioning, c...",
+      "relevant": 5,
+      "retrieved_relevant": 2,
+      "recall": 0.4
+    },
+    {
+      "query": "Based on the JD below recommend me assessment for the Consultant position in my ...",
+      "relevant": 5,
+      "retrieved_relevant": 1,
+      "recall": 0.2
+    },
+    {
+      "query": "I want to hire a Senior Data Analyst with 5 years of experience and expertise in...",
+      "relevant": 10,
+      "retrieved_relevant": 7,
+      "recall": 0.7
+    }
+  ],
+  "n_queries": 10
+}

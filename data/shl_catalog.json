@@ -1,0 +1,1514 @@
+[
+  {
+    "name": "Core Java (Entry Level)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/core-java-entry-level-new/",
+    "description": "Measures knowledge of core Java programming concepts for entry level developers. Covers OOP, data structures, exception handling, and basic Java syntax.",
+    "duration": 40,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Core Java (Advanced Level)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/core-java-advanced-level-new/",
+    "description": "Advanced assessment of Java programming skills including concurrency, JVM, design patterns, Spring framework, and enterprise Java development.",
+    "duration": 40,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Java 8",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+    "description": "Measures knowledge of Java 8 features including lambdas, streams, functional interfaces, Optional, and new Date/Time API.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Python (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/python-new/",
+    "description": "Multi-choice test that measures the knowledge of Python programming, databases, modules and library. For candidates applying for software engineer or programmer roles.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "SQL Server (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-server-new/",
+    "description": "Measures knowledge of Microsoft SQL Server, T-SQL queries, stored procedures, indexing, and database design concepts.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "JavaScript (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/javascript-new/",
+    "description": "Assesses knowledge of JavaScript programming including ES6+, DOM manipulation, asynchronous programming, and web APIs.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "HTML/CSS (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/htmlcss-new/",
+    "description": "Tests knowledge of HTML5 and CSS3 for web development, including semantic HTML, CSS selectors, layouts, and responsive design.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "CSS3 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/css3-new/",
+    "description": "Evaluates knowledge of CSS3 features including flexbox, grid, animations, media queries, and advanced styling techniques.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Selenium (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/selenium-new/",
+    "description": "Assesses skills in Selenium WebDriver for automated web testing, test scripting, and test framework knowledge.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Manual Testing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/manual-testing-new/",
+    "description": "Tests knowledge of software testing methodologies, test case design, bug tracking, and QA processes for manual testers.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Automata SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-sql-new/",
+    "description": "Practical SQL coding test where candidates write actual SQL queries. Tests complex joins, subqueries, aggregations, and data manipulation.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Simulations"
+    ]
+  },
+  {
+    "name": "Automata Fix (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-fix-new/",
+    "description": "Coding simulation test where candidates debug and fix broken code. Assesses problem-solving and programming proficiency across multiple languages.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Simulations"
+    ]
+  },
+  {
+    "name": "Automata Selenium",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-selenium/",
+    "description": "Practical test automation simulation using Selenium WebDriver. Candidates write automated test scripts for web applications.",
+    "duration": 60,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Simulations"
+    ]
+  },
+  {
+    "name": "Tableau (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/tableau-new/",
+    "description": "Tests proficiency in Tableau data visualization, dashboard creation, calculated fields, and visual analytics.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Microsoft Excel 365 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-excel-365-new/",
+    "description": "Advanced assessment of Microsoft Excel 365 including complex formulas, pivot tables, data analysis, VBA macros, and advanced functions.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Microsoft Excel 365 Essentials (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-excel-365-essentials-new/",
+    "description": "Foundational Excel 365 skills including basic formulas, charts, sorting, filtering, and basic spreadsheet management.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Data Warehousing Concepts",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/data-warehousing-concepts/",
+    "description": "Tests knowledge of data warehousing principles, ETL processes, dimensional modeling, star schema, and business intelligence concepts.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "SQL Server Analysis Services (SSAS) (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-server-analysis-services-%28ssas%29-%28new%29/",
+    "description": "Evaluates knowledge of SQL Server Analysis Services for OLAP cubes, MDX queries, and multidimensional data analysis.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Search Engine Optimization (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/search-engine-optimization-new/",
+    "description": "Tests knowledge of SEO techniques, keyword research, on-page and off-page optimization, analytics, and search engine algorithms.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Digital Advertising (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/digital-advertising-new/",
+    "description": "Assesses knowledge of digital marketing platforms, PPC advertising, social media advertising, programmatic ads, and campaign management.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Marketing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/marketing-new/",
+    "description": "Tests knowledge of marketing principles, brand management, market research, campaign planning, and marketing analytics.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "English Comprehension (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/english-comprehension-new/",
+    "description": "Measures English reading comprehension, vocabulary, grammar, and written communication skills for professional roles.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Written English v1",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/written-english-v1/",
+    "description": "Evaluates written English proficiency including grammar, punctuation, style, clarity, and professional business writing skills.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "SVAR - Spoken English (Indian Accent, New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/svar-spoken-english-indian-accent-new/",
+    "description": "AI-powered spoken English assessment measuring pronunciation, fluency, grammar, and vocabulary for Indian-accent speakers.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Drupal (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/drupal-new/",
+    "description": "Tests knowledge of Drupal CMS including content management, module development, theming, and site configuration.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Basic Computer Literacy - Windows 10 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/basic-computer-literacy-windows-10-new/",
+    "description": "Assesses fundamental computer literacy skills including Windows OS navigation, file management, internet usage, and basic office applications.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "WriteX Email Writing Sales (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/writex-email-writing-sales-new/",
+    "description": "Practical business email writing assessment for sales professionals. Tests persuasive writing, clarity, and professional tone in sales communications.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Global Skills Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/global-skills-assessment/",
+    "description": "Comprehensive assessment of cross-cultural awareness, global business acumen, and international workplace skills.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Verify - Verbal Ability (Next Generation)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-verbal-ability-next-generation/",
+    "description": "Next generation adaptive verbal reasoning test measuring ability to understand written information, draw conclusions, and evaluate arguments.",
+    "duration": 17,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Verify - Numerical Ability",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-ability/",
+    "description": "Measures numerical reasoning ability including data interpretation, statistical analysis, and mathematical problem solving in business contexts.",
+    "duration": 17,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "SHL Verify Interactive - Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/shl-verify-interactive-inductive-reasoning/",
+    "description": "Interactive inductive reasoning test measuring abstract thinking, pattern recognition, and logical reasoning with animated sequences.",
+    "duration": 24,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "SHL Verify Interactive - Numerical Calculation",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/shl-verify-interactive-numerical-calculation/",
+    "description": "Interactive numerical calculation test assessing speed and accuracy in basic arithmetic, percentages, and numerical operations.",
+    "duration": 25,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Verify - Deductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-deductive-reasoning/",
+    "description": "Measures deductive logical reasoning ability, including syllogisms, logical sequences, and formal reasoning problems.",
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Verify - Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-inductive-reasoning/",
+    "description": "Measures ability to identify patterns and rules in abstract information, assessing general cognitive ability and learning potential.",
+    "duration": 24,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Verify - Checking",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-checking/",
+    "description": "Assesses speed and accuracy in checking numerical and verbal data, important for clerical and administrative roles.",
+    "duration": 7,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Verify G+ Cognitive Ability",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-g-plus-cognitive-ability/",
+    "description": "Comprehensive cognitive ability assessment measuring verbal, numerical, and inductive reasoning for broad talent assessment.",
+    "duration": 36,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/numerical-reasoning/",
+    "description": "Classic numerical reasoning test measuring the ability to make correct decisions based on numerical data, tables, and charts.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Verbal Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verbal-reasoning/",
+    "description": "Classic verbal reasoning assessment measuring comprehension and logical reasoning from written passages.",
+    "duration": 19,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Reading Comprehension",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/reading-comprehension/",
+    "description": "Assesses reading comprehension and ability to understand and interpret complex written materials in professional settings.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Occupational Personality Questionnaire (OPQ32r)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+    "description": "World's leading occupational personality assessment measuring 32 dimensions of personality relevant to work performance and behavior.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Motivation Questionnaire (MQ)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/motivation-questionnaire-mq/",
+    "description": "Measures what motivates and energizes individuals at work, covering 18 motivation dimensions to improve engagement and retention.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Universal Competency Report (UCR)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/universal-competency-report/",
+    "description": "OPQ-based report mapping personality to universal competencies, predicting workplace behavior across multiple competency domains.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Situations - Adaptive",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/situations-adaptive/",
+    "description": "Adaptive situational judgment test measuring how candidates respond to realistic workplace situations and behavioral tendencies.",
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior",
+      "Biodata & Situational Judgement"
+    ]
+  },
+  {
+    "name": "Technology Professional 8.0 Job Focused Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/technology-professional-8-0-job-focused-assessment/",
+    "description": "The Technology Job Focused Assessment assesses key behavioral attributes required for success in fast-paced technology roles.",
+    "duration": 16,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Competencies",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "OPQ Leadership Report",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/opq-leadership-report/",
+    "description": "Personality-based leadership assessment evaluating leadership potential and effectiveness across key leadership competencies.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Competencies",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "OPQ Team Types and Leadership Styles Report",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/opq-team-types-and-leadership-styles-report/",
+    "description": "Assesses team role preferences and leadership styles based on OPQ personality data, suitable for team development and selection.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Competencies",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Manager 8.0 JFA (4310)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/manager-8-0-jfa-4310/",
+    "description": "Job focused assessment for manager-level candidates measuring leadership, decision making, people management, and strategic competencies.",
+    "duration": 40,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Competencies"
+    ]
+  },
+  {
+    "name": "Enterprise Leadership Report",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/enterprise-leadership-report/",
+    "description": "Comprehensive leadership effectiveness report assessing enterprise leadership capabilities including vision, strategy, and organizational influence.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Development & 360",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Enterprise Leadership Report 2.0",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/enterprise-leadership-report-2-0/",
+    "description": "Updated enterprise leadership assessment measuring C-suite and senior leader effectiveness across modern leadership dimensions.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Development & 360",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Entry Level Sales 7.1",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/entry-level-sales-7-1/",
+    "description": "Comprehensive assessment for entry-level sales roles measuring sales potential, customer orientation, and fundamental sales competencies.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Biodata & Situational Judgement",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Entry Level Sales Sift Out 7.1",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/entry-level-sales-sift-out-7-1/",
+    "description": "Screening assessment designed to identify unsuitable candidates for entry-level sales positions based on key sales attitudes.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Biodata & Situational Judgement"
+    ]
+  },
+  {
+    "name": "General Entry Level - Data Entry 7.0 Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/general-entry-level-data-entry-7-0-solution/",
+    "description": "Assessment for data entry positions measuring accuracy, speed, attention to detail, and basic computer skills.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Biodata & Situational Judgement",
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Administrative Professional - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/administrative-professional-short-form/",
+    "description": "Targeted assessment for administrative professionals measuring organizational skills, attention to detail, verbal and numerical reasoning.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Biodata & Situational Judgement",
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Financial Professional - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/financial-professional-short-form/",
+    "description": "Assessment for financial professionals measuring numerical reasoning, attention to detail, and financial acumen.",
+    "duration": 40,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Biodata & Situational Judgement",
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Bank Administrative Assistant - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/bank-administrative-assistant-short-form/",
+    "description": "Designed for bank administrative assistant roles, assessing numerical accuracy, verbal comprehension, and administrative skills.",
+    "duration": 38,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Biodata & Situational Judgement",
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Interpersonal Communications",
+    "url": "https://www.shl.com/products/product-catalog/view/interpersonal-communications/",
+    "description": "Assesses interpersonal communication skills including active listening, empathy, conflict resolution, collaboration, and stakeholder management.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Competencies",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Business Communication (Adaptive)",
+    "url": "https://www.shl.com/products/product-catalog/view/business-communication-adaptive/",
+    "description": "Adaptive assessment measuring professional business communication skills including written communication, presentation, and interpersonal effectiveness.",
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Competencies",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Professional 7.1 Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/professional-7-1-solution/",
+    "description": "Comprehensive professional-level assessment including verbal, numerical, and inductive reasoning for mid-to-senior professional roles.",
+    "duration": 60,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "Professional 7.0 Solution (3958)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/professional-7-0-solution-3958/",
+    "description": "Professional assessment battery covering verbal reasoning, numerical reasoning, and abstract thinking for professional-level candidates.",
+    "duration": 55,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude"
+    ]
+  },
+  {
+    "name": "Entry Level Sales Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/entry-level-sales-solution/",
+    "description": "Complete assessment solution for entry-level sales hiring including personality, situational judgment, and basic aptitude.",
+    "duration": 45,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior",
+      "Biodata & Situational Judgement"
+    ]
+  },
+  {
+    "name": "Sales Representative Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sales-representative-solution/",
+    "description": "Sales assessment for sales representative hiring, evaluating sales motivation, persuasion skills, resilience, and customer focus.",
+    "duration": 45,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior",
+      "Biodata & Situational Judgement"
+    ]
+  },
+  {
+    "name": "Technical Sales Associate Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/technical-sales-associate-solution/",
+    "description": "Specialized assessment combining technical knowledge with sales competencies for technical sales roles.",
+    "duration": 50,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "R (Programming)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/r-new/",
+    "description": "Tests proficiency in R programming language for statistical computing, data analysis, visualization, and machine learning.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Machine Learning (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/machine-learning-new/",
+    "description": "Assesses knowledge of machine learning concepts including supervised and unsupervised learning, model evaluation, and common algorithms.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Deep Learning (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/deep-learning-new/",
+    "description": "Tests knowledge of deep learning, neural networks, CNN, RNN, transformer architectures, and deep learning frameworks.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Natural Language Processing (NLP) (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/nlp-new/",
+    "description": "Assesses NLP concepts including text processing, sentiment analysis, named entity recognition, and language modeling.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "TensorFlow (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/tensorflow-new/",
+    "description": "Tests proficiency in TensorFlow framework for building and deploying machine learning models.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "PyTorch (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/pytorch-new/",
+    "description": "Evaluates knowledge of PyTorch for deep learning model development, training, and deployment.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "C++ (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/c-plus-plus-new/",
+    "description": "Tests C++ programming skills including OOP, STL, memory management, templates, and modern C++ features.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "C# (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/c-sharp-new/",
+    "description": "Measures C# programming proficiency including .NET framework, LINQ, async programming, and object-oriented design patterns.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": ".NET Framework (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/dot-net-framework-new/",
+    "description": "Tests knowledge of .NET framework components, ASP.NET, Entity Framework, and .NET application development.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "React.js (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/reactjs-new/",
+    "description": "Assesses React.js skills including components, hooks, state management, React Router, and modern React patterns.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Node.js (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/nodejs-new/",
+    "description": "Tests Node.js proficiency including Express.js, asynchronous programming, REST API development, and server-side JavaScript.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Angular (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/angular-new/",
+    "description": "Evaluates Angular framework knowledge including components, services, dependency injection, RxJS, and TypeScript.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "AWS Cloud Practitioner (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/aws-cloud-practitioner-new/",
+    "description": "Tests foundational AWS cloud knowledge including core services, cloud concepts, security, and billing.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Microsoft Azure (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-azure-new/",
+    "description": "Assesses Azure cloud services knowledge including compute, storage, networking, and Azure-specific solutions.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Docker (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/docker-new/",
+    "description": "Tests Docker containerization skills including image creation, container management, Docker Compose, and container orchestration.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Kubernetes (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/kubernetes-new/",
+    "description": "Evaluates Kubernetes orchestration knowledge including pods, services, deployments, and cluster management.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Git (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/git-new/",
+    "description": "Assesses Git version control skills including branching, merging, rebasing, and collaborative workflow management.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Agile Methodology (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/agile-methodology-new/",
+    "description": "Tests knowledge of Agile development methodology, Scrum framework, sprint planning, and agile project management tools.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Jira (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/jira-new/",
+    "description": "Assesses Jira project management tool proficiency including issue tracking, sprint management, workflows, and reporting.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Confluence (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/confluence-new/",
+    "description": "Tests Confluence wiki and documentation tool skills for team collaboration, knowledge management, and documentation.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Product Management (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/product-management-new/",
+    "description": "Assesses product management skills including product strategy, roadmap planning, user story writing, prioritization, and go-to-market planning.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "SDLC (Software Development Lifecycle) (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sdlc-new/",
+    "description": "Tests knowledge of software development lifecycle methodologies, phases, requirements gathering, and project management.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Microsoft Power BI (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-power-bi-new/",
+    "description": "Evaluates Microsoft Power BI skills including data modeling, DAX formulas, report creation, and dashboard publishing.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Microsoft Word 365 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-word-365-new/",
+    "description": "Assesses Microsoft Word 365 proficiency including document formatting, styles, mail merge, and collaboration features.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Microsoft PowerPoint 365 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-powerpoint-365-new/",
+    "description": "Tests Microsoft PowerPoint 365 skills including presentation design, animations, slide transitions, and multimedia integration.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Salesforce (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/salesforce-new/",
+    "description": "Measures Salesforce CRM proficiency including leads, opportunities, reports, dashboards, and Salesforce administration.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Cybersecurity Fundamentals (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/cybersecurity-fundamentals-new/",
+    "description": "Tests foundational cybersecurity knowledge including network security, threat assessment, encryption, and security best practices.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Network Fundamentals (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/network-fundamentals-new/",
+    "description": "Assesses networking knowledge including TCP/IP, routing, switching, firewalls, and network protocols.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Customer Service (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/customer-service-new/",
+    "description": "Measures customer service skills including problem resolution, empathy, communication, and customer satisfaction techniques.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "Customer Support (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/customer-support-new/",
+    "description": "Tests customer support competencies including ticket handling, escalation procedures, CRM usage, and customer communication.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "Financial Analysis (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/financial-analysis-new/",
+    "description": "Assesses financial analysis skills including ratio analysis, financial modeling, forecasting, and investment evaluation.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Accounting (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/accounting-new/",
+    "description": "Tests accounting knowledge including GAAP, financial statements, journal entries, and balance sheet reconciliation.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Project Management (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/project-management-new/",
+    "description": "Tests project management skills including planning, scheduling, resource management, risk assessment, and PMP concepts.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "Human Resources (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/human-resources-new/",
+    "description": "Assesses HR knowledge including recruitment, compensation, employee relations, performance management, and HR compliance.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Supply Chain Management (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/supply-chain-management-new/",
+    "description": "Tests supply chain knowledge including logistics, inventory management, procurement, and supply chain optimization.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "TypeScript (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/typescript-new/",
+    "description": "Evaluates TypeScript skills including type system, interfaces, generics, decorators, and TypeScript with modern frameworks.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "PHP (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/php-new/",
+    "description": "Assesses PHP programming skills including OOP, database interactions, web development frameworks, and PHP 8 features.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "MongoDB (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/mongodb-new/",
+    "description": "Tests MongoDB NoSQL database knowledge including document model, aggregation pipeline, indexing, and database operations.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "PostgreSQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/postgresql-new/",
+    "description": "Measures PostgreSQL database skills including advanced queries, stored procedures, JSON operations, and database administration.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Data Analysis (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/data-analysis-new/",
+    "description": "Tests data analysis skills including statistical methods, data cleaning, visualization, and business intelligence reporting.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Business Analysis (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/business-analysis-new/",
+    "description": "Assesses business analysis skills including requirements gathering, process modeling, stakeholder management, and solution assessment.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "Content Writing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/content-writing-new/",
+    "description": "Tests content writing skills including copywriting, content strategy, blog writing, storytelling, and editorial skills.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Workplace English",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/workplace-english/",
+    "description": "Comprehensive workplace English language assessment covering reading, writing, grammar, and professional communication.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Graduate 8.0 Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/graduate-8-0-solution/",
+    "description": "Graduate-level assessment battery combining cognitive ability tests and personality questionnaire for graduate recruitment.",
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Graduate 7.0 Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/graduate-7-0-solution/",
+    "description": "Graduate recruitment assessment measuring verbal, numerical, inductive reasoning, and behavioral traits.",
+    "duration": 55,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Situational Judgement Test - Customer Service",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sjt-customer-service/",
+    "description": "Situational judgment test for customer service roles measuring judgment in realistic customer service scenarios.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Biodata & Situational Judgement"
+    ]
+  },
+  {
+    "name": "Situational Judgement Test - Sales",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sjt-sales/",
+    "description": "Sales situational judgment test presenting realistic sales scenarios to evaluate judgment and decision-making in sales contexts.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Biodata & Situational Judgement"
+    ]
+  },
+  {
+    "name": "Resilience (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/resilience-new/",
+    "description": "Assesses personal resilience, adaptability, stress tolerance, and ability to perform under pressure and setbacks.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Emotional Intelligence (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/emotional-intelligence-new/",
+    "description": "Measures emotional intelligence dimensions including self-awareness, self-management, social awareness, and relationship management.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "Remote Worker Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/remote-worker-assessment/",
+    "description": "Assesses suitability for remote work including self-management, digital communication, home environment adaptability, and virtual collaboration.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "Automata Pro",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-pro/",
+    "description": "Advanced coding simulation platform for software engineers to solve real-world programming challenges in multiple languages.",
+    "duration": 60,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Simulations",
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Financial Modeling Simulation",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/financial-modeling-simulation/",
+    "description": "Hands-on financial modeling simulation where candidates build financial models, valuations, and scenario analysis.",
+    "duration": 45,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Simulations",
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "In-basket Exercise",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/in-basket-exercise/",
+    "description": "Leadership in-basket simulation exercise assessing decision-making, prioritization, and managerial judgment.",
+    "duration": 45,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Assessment Exercises"
+    ]
+  },
+  {
+    "name": "Analysis Exercise",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/analysis-exercise/",
+    "description": "Analytical assessment exercise requiring candidates to analyze complex business data and present recommendations.",
+    "duration": 40,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Assessment Exercises"
+    ]
+  },
+  {
+    "name": "Linux Administration (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/linux-administration-new/",
+    "description": "Tests Linux system administration skills including command line, scripting, system configuration, and server management.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "DevOps Fundamentals (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/devops-fundamentals-new/",
+    "description": "Assesses DevOps knowledge including CI/CD pipelines, infrastructure as code, monitoring, and deployment automation.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Scrum Master (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/scrum-master-new/",
+    "description": "Tests Scrum Master skills including facilitation, sprint ceremonies, impediment removal, and Agile coaching.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "Business Intelligence (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/business-intelligence-new/",
+    "description": "Tests BI concepts, data modeling, reporting tools, ETL processes, and data-driven decision making.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Spark and Hadoop (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/spark-hadoop-new/",
+    "description": "Assesses big data skills including Apache Spark, Hadoop ecosystem, MapReduce, and distributed data processing.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Social Media Marketing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/social-media-marketing-new/",
+    "description": "Tests social media strategy, platform management, content creation, community engagement, and analytics.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Google Analytics (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/google-analytics-new/",
+    "description": "Assesses Google Analytics proficiency including tracking setup, audience analysis, goal configuration, and report interpretation.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "UX Design (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/ux-design-new/",
+    "description": "Tests UX design knowledge including user research, wireframing, usability testing, and user-centered design principles.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Corporate Finance (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/corporate-finance-new/",
+    "description": "Tests corporate finance knowledge including capital budgeting, valuation, cost of capital, and financial strategy.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Microsoft Access (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-access-new/",
+    "description": "Tests Microsoft Access database skills including table design, queries, forms, and report creation.",
+    "duration": 20,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "English Comprehension (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/english-comprehension-new/",
+    "description": "Measures English reading comprehension, vocabulary, grammar, and written communication skills for professional roles.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "name": "Enterprise Leadership Report",
+    "url": "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report/",
+    "description": "Comprehensive leadership effectiveness report assessing enterprise leadership capabilities including vision, strategy, and organizational influence.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Development & 360",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Enterprise Leadership Report 2.0",
+    "url": "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report-2-0/",
+    "description": "Updated enterprise leadership assessment measuring C-suite and senior leader effectiveness across modern leadership dimensions.",
+    "duration": 30,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Development & 360",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Occupational Personality Questionnaire (OPQ32r)",
+    "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+    "description": "World's leading occupational personality assessment measuring 32 dimensions of personality relevant to work performance and behavior.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Professional 7.1 Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/professional-7-1-solution/",
+    "description": "Comprehensive professional-level assessment including verbal, numerical, and inductive reasoning for mid-to-senior professional roles.",
+    "duration": 60,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Ability & Aptitude",
+      "Competencies"
+    ]
+  },
+  {
+    "name": "OPQ Team Types and Leadership Styles Report",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/opq-team-types-and-leadership-styles-report",
+    "description": "Assesses team role preferences and leadership styles based on OPQ personality data, suitable for team development and selection.",
+    "duration": 25,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Competencies",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Interpersonal Communications",
+    "url": "https://www.shl.com/products/product-catalog/view/interpersonal-communications/",
+    "description": "Assesses interpersonal communication skills including active listening, empathy, conflict resolution, collaboration, and stakeholder management.",
+    "duration": 15,
+    "adaptive_support": "No",
+    "remote_support": "Yes",
+    "test_type": [
+      "Competencies",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "name": "Business Communication (Adaptive)",
+    "url": "https://www.shl.com/products/product-catalog/view/business-communication-adaptive/",
+    "description": "Adaptive assessment measuring professional business communication skills including written communication, presentation, and interpersonal effectiveness.",
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes",
+    "test_type": [
+      "Competencies",
+      "Personality & Behavior"
+    ]
+  }
+]
